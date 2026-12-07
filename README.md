@@ -4,7 +4,7 @@ A Persian (RTL), multi-page concept website for an architecture and construction
 
 ## Live Demo
 
-GitHub Pages deployment is configured. After the repository is made public and the first Actions deployment succeeds, the site will be available at: https://farahnazasgharpour1-glitch.github.io/radmehr-group-portfolio/
+GitHub Pages deployment is configured. After the repository is made public and the first Actions deployment succeeds, the site will be available at: https://farahnazasgharpour1-glitch.github.io/radmehr-group/
 
 > The website is a concept/demo project, not an official company website. Project imagery and case studies are presented as design concepts; they do not claim completed construction work or real client commissions.
 
