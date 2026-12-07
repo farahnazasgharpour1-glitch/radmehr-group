@@ -5,7 +5,7 @@
 ## اجرا و انتشار
 - فایل `index.html` در ریشه، صفحه اصلی است.
 - مخزن برای انتشار با GitHub Pages آماده شده است.
-- پس از عمومی‌شدن مخزن و موفقیت اولین اجرای GitHub Actions، نشانی سایت در این مسیر خواهد بود: `https://farahnazasgharpour1-glitch.github.io/radmehr-group-portfolio/`.
+- پس از عمومی‌شدن مخزن و موفقیت اولین اجرای GitHub Actions، نشانی سایت در این مسیر خواهد بود: `https://farahnazasgharpour1-glitch.github.io/radmehr-group/`.
 - در تنظیمات مخزن، بخش Settings → Pages، گزینهٔ Source باید روی GitHub Actions قرار بگیرد.
 
 ## ساختار
